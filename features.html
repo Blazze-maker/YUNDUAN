@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>功能介绍 - 智能分类垃圾桶</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <div class="logo-icon"><i class="fas fa-recycle"></i></div>
+            <span class="zh">西电智能分类</span>
+            <span class="en">XDU Smart Bin</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="zh">首页</a><a href="index.html" class="en">Home</a></li>
+            <li><a href="features.html" class="active zh">功能介绍</a><a href="features.html" class="active en">Features</a></li>
+            <li><a href="team.html" class="zh">团队信息</a><a href="team.html" class="en">Team</a></li>
+        </ul>
+        <button class="lang-switch" id="langSwitch">EN</button>
+    </nav>
+
+    <section style="padding-top: 120px; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); min-height: 40vh; display: flex; align-items: center; justify-content: center; text-align: center;">
+        <div class="fade-in">
+            <h1 style="font-size: 3rem; color: white; margin-bottom: 15px;" class="zh">功能详细介绍</h1>
+            <h1 style="font-size: 3rem; color: white; margin-bottom: 15px;" class="en">Detailed Features</h1>
+            <p style="color: rgba(255,255,255,0.8); font-size: 1.1rem;" class="zh">深入了解智能分类垃圾桶的每一项创新功能</p>
+            <p style="color: rgba(255,255,255,0.8); font-size: 1.1rem;" class="en">Deep dive into every innovative feature</p>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="section-header fade-in">
+            <h2 class="zh">系统架构</h2>
+            <h2 class="en">System Architecture</h2>
+            <p class="zh">四大核心模块协同工作，实现智能化垃圾分类</p>
+            <p class="en">Four core modules working together for intelligent waste sorting</p>
+        </div>
+        <div style="max-width: 1000px; margin: 0 auto; display: grid; gap: 30px;">
+            <div class="feature-card fade-in" style="display: grid; grid-template-columns: auto 1fr; gap: 30px; align-items: center;">
+                <div class="feature-icon" style="width: 80px; height: 80px; font-size: 2rem;"><i class="fas fa-comments"></i></div>
+                <div>
+                    <h3 class="zh">语音与LCD交互系统</h3>
+                    <h3 class="en">Voice & LCD Interaction System</h3>
+                    <p class="zh">机器人通过内置扬声器发出语音提示，引导用户正确投放垃圾。LCD屏幕实时显示当前垃圾桶状态、分类指引和操作反馈。系统支持中英文双语提示，确保不同用户都能轻松使用。</p>
+                    <p class="en">The robot uses built-in speakers for voice guidance to help users dispose of waste correctly. The LCD screen displays real-time bin status, sorting guidance, and operation feedback. Supports bilingual Chinese/English prompts.</p>
+                </div>
+            </div>
+            <div class="feature-card fade-in" style="display: grid; grid-template-columns: auto 1fr; gap: 30px; align-items: center;">
+                <div class="feature-icon" style="width: 80px; height: 80px; font-size: 2rem; background: linear-gradient(135deg, #FF6B6B, #EE5A24);"><i class="fas fa-palette"></i></div>
+                <div>
+                    <h3 class="zh">颜色识别分类引擎</h3>
+                    <h3 class="en">Color Recognition Sorting Engine</h3>
+                    <p class="zh">采用高精度颜色传感器，通过识别垃圾包装颜色判断垃圾种类：蓝色代表可回收物、红色代表有害垃圾、绿色代表厨余垃圾、灰色代表其他垃圾。传感器响应时间小于100ms，准确率达95%以上。</p>
+                    <p class="en">High-precision color sensors identify waste type by packaging color: blue for recyclables, red for hazardous, green for kitchen waste, gray for other waste. Response time under 100ms with 95%+ accuracy.</p>
+                </div>
+            </div>
+            <div class="feature-card fade-in" style="display: grid; grid-template-columns: auto 1fr; gap: 30px; align-items: center;">
+                <div class="feature-icon" style="width: 80px; height: 80px; font-size: 2rem; background: linear-gradient(135deg, #4834d4, #686de0);"><i class="fas fa-ruler-horizontal"></i></div>
+                <div>
+                    <h3 class="zh">红外安全距离检测</h3>
+                    <h3 class="en">Infrared Safety Distance Detection</h3>
+                    <p class="zh">配备红外测距传感器，实时监测用户与机器的距离。当检测到用户在场且距离大于10cm时，系统激活工作模式；若距离过近，LED指示灯闪烁警告并暂停操作，确保用户安全。</p>
+                    <p class="en">Equipped with infrared distance sensors that monitor user proximity in real-time. The system activates when users are present beyond 10cm; if too close, LED indicators flash warnings and operations pause for safety.</p>
+                </div>
+            </div>
+            <div class="feature-card fade-in" style="display: grid; grid-template-columns: auto 1fr; gap: 30px; align-items: center;">
+                <div class="feature-icon" style="width: 80px; height: 80px; font-size: 2rem; background: linear-gradient(135deg, #00b894, #00cec9);"><i class="fas fa-wifi"></i></div>
+                <div>
+                    <h3 class="zh">L610物联网通信模块</h3>
+                    <h3 class="en">L610 IoT Communication Module</h3>
+                    <p class="zh">集成移远L610 4G Cat.1通信模块，实现低功耗广域网连接。用户可通过微信小程序实时查看四个分类桶的填充状态、历史投放记录和设备运行日志。当任一垃圾桶容量超过80%时，系统自动向物业中心发送短信告警。</p>
+                    <p class="en">Integrated Quectel L610 4G Cat.1 module for low-power wide-area connectivity. Users can check fill status, history, and logs via WeChat mini-program. Auto SMS alerts sent to property management when capacity exceeds 80%.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding: 80px 5%; background: white;">
+        <div class="section-header fade-in">
+            <h2 class="zh">工作模式</h2>
+            <h2 class="en">Operation Modes</h2>
+            <p class="zh">双模式设计，满足不同场景需求</p>
+            <p class="en">Dual-mode design for different scenarios</p>
+        </div>
+        <div style="max-width: 900px; margin: 0 auto;">
+            <div class="mode-tabs fade-in">
+                <button class="mode-tab active" data-mode="operation"><i class="fas fa-play"></i> <span class="zh-inline">操作模式</span><span class="en-inline">Operation Mode</span></button>
+                <button class="mode-tab" data-mode="maintenance"><i class="fas fa-tools"></i> <span class="zh-inline">维护模式</span><span class="en-inline">Maintenance Mode</span></button>
+            </div>
+            <div id="operation-mode" class="mode-content active">
+                <h3 style="color: var(--xidian-red); margin-bottom: 20px;" class="zh"><i class="fas fa-play-circle"></i> 操作模式</h3>
+                <h3 style="color: var(--xidian-red); margin-bottom: 20px;" class="en"><i class="fas fa-play-circle"></i> Operation Mode</h3>
+                <ul style="list-style: none; line-height: 2.2; color: var(--gray);">
+                    <li class="zh"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> 机器人自动运行，无需人工干预</li>
+                    <li class="en"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> Robot operates automatically without manual intervention</li>
+                    <li class="zh"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> LCD界面和LED指示器实时显示执行状态</li>
+                    <li class="en"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> LCD interface and LED indicators show real-time status</li>
+                    <li class="zh"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> 语音引导用户完成垃圾投放</li>
+                    <li class="en"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> Voice guidance for waste disposal</li>
+                    <li class="zh"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> 颜色传感器自动识别并分类存储</li>
+                    <li class="en"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> Color sensors auto-identify and sort waste</li>
+                    <li class="zh"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> 红外检测确保用户在场且保持安全距离</li>
+                    <li class="en"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> Infrared detection ensures user presence and safe distance</li>
+                </ul>
+            </div>
+            <div id="maintenance-mode" class="mode-content">
+                <h3 style="color: var(--xidian-red); margin-bottom: 20px;" class="zh"><i class="fas fa-tools"></i> 维护模式</h3>
+                <h3 style="color: var(--xidian-red); margin-bottom: 20px;" class="en"><i class="fas fa-tools"></i> Maintenance Mode</h3>
+                <ul style="list-style: none; line-height: 2.2; color: var(--gray);">
+                    <li class="zh"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> 管理员通过Android上位机设置初始工作参数</li>
+                    <li class="en"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> Admin configures initial parameters via Android host computer</li>
+                    <li class="zh"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> LCD屏幕显示机器人工作进度和系统日志</li>
+                    <li class="en"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> LCD displays work progress and system logs</li>
+                    <li class="zh"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> 支持传感器校准和固件升级</li>
+                    <li class="en"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> Supports sensor calibration and firmware updates</li>
+                    <li class="zh"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> 可手动测试各分类桶开合机构</li>
+                    <li class="en"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> Manual testing of sorting bin mechanisms</li>
+                    <li class="zh"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> 查看物联网通信状态和数据上报记录</li>
+                    <li class="en"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> View IoT communication status and data logs</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding: 80px 5%; background: linear-gradient(135deg, #f8f9fa, #e9ecef);">
+        <div class="section-header fade-in">
+            <h2 class="zh">物联网实时监控</h2>
+            <h2 class="en">IoT Real-time Monitoring</h2>
+            <p class="zh">L610通信模块实现云端数据交互</p>
+            <p class="en">L610 module enables cloud data interaction</p>
+        </div>
+        <div class="comm-demo fade-in" style="max-width: 800px; margin: 0 auto;">
+            <div class="comm-status">
+                <div class="status-dot"></div>
+                <span style="font-weight: 600;" class="zh">系统在线 - 数据实时同步中</span>
+                <span style="font-weight: 600;" class="en">System Online - Real-time Sync</span>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; margin-top: 20px;">
+                <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center;">
+                    <div style="font-size: 2rem; color: #4CAF50;"><i class="fas fa-recycle"></i></div>
+                    <div style="margin-top: 10px; font-size: 0.9rem;" class="zh">可回收物: 45%</div>
+                    <div style="margin-top: 10px; font-size: 0.9rem;" class="en">Recyclables: 45%</div>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center;">
+                    <div style="font-size: 2rem; color: #f44336;"><i class="fas fa-skull-crossbones"></i></div>
+                    <div style="margin-top: 10px; font-size: 0.9rem;" class="zh">有害垃圾: 12%</div>
+                    <div style="margin-top: 10px; font-size: 0.9rem;" class="en">Hazardous: 12%</div>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center;">
+                    <div style="font-size: 2rem; color: #8BC34A;"><i class="fas fa-apple-alt"></i></div>
+                    <div style="margin-top: 10px; font-size: 0.9rem;" class="zh">厨余垃圾: 67%</div>
+                    <div style="margin-top: 10px; font-size: 0.9rem;" class="en">Kitchen: 67%</div>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center;">
+                    <div style="font-size: 2rem; color: #9E9E9E;"><i class="fas fa-trash"></i></div>
+                    <div style="margin-top: 10px; font-size: 0.9rem;" class="zh">其他垃圾: 23%</div>
+                    <div style="margin-top: 10px; font-size: 0.9rem;" class="en">Other: 23%</div>
+                </div>
+            </div>
+            <div style="margin-top: 20px; padding: 15px; background: rgba(255,255,255,0.05); border-radius: 8px; font-size: 0.85rem; color: rgba(255,255,255,0.7);">
+                <i class="fas fa-info-circle"></i>
+                <span class="zh-inline"> 数据通过L610 4G模块每30秒上报一次至云端服务器</span>
+                <span class="en-inline"> Data uploaded to cloud server every 30s via L610 4G module</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4 class="zh">关于项目</h4>
+                <h4 class="en">About Project</h4>
+                <p class="zh">本作品为西安电子科技大学通信工程学院大二学生课程设计项目。</p>
+                <p class="en">A course design project by sophomore students at Xidian University.</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="zh">联系方式</h4>
+                <h4 class="en">Contact</h4>
+                <p><i class="fas fa-envelope"></i> project@xidian.edu.cn</p>
+                <p><i class="fas fa-map-marker-alt"></i> <span class="zh-inline">西安市长安区西沣路266号</span><span class="en-inline">Xi'an, China</span></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 <span class="zh-inline">西安电子科技大学</span><span class="en-inline">Xidian University</span> | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

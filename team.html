@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>团队信息 - 智能分类垃圾桶</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <div class="logo-icon"><i class="fas fa-recycle"></i></div>
+            <span class="zh">西电智能分类</span>
+            <span class="en">XDU Smart Bin</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="zh">首页</a><a href="index.html" class="en">Home</a></li>
+            <li><a href="features.html" class="zh">功能介绍</a><a href="features.html" class="en">Features</a></li>
+            <li><a href="team.html" class="active zh">团队信息</a><a href="team.html" class="active en">Team</a></li>
+        </ul>
+        <button class="lang-switch" id="langSwitch">EN</button>
+    </nav>
+
+    <section class="team-section">
+        <div class="section-header fade-in">
+            <h2 class="zh">项目团队</h2>
+            <h2 class="en">Our Team</h2>
+            <p class="zh">西安电子科技大学通信工程学院 · 大二学生课程设计</p>
+            <p class="en">Xidian University · School of Telecommunications · Sophomore Project</p>
+        </div>
+
+        <div style="max-width: 900px; margin: 0 auto 60px; background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); text-align: center;" class="fade-in">
+            <div style="width: 100px; height: 100px; background: linear-gradient(135deg, var(--xidian-red), var(--xidian-gold)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 2.5rem;">
+                <i class="fas fa-university"></i>
+            </div>
+            <h3 style="color: var(--xidian-red); margin-bottom: 10px;" class="zh">西安电子科技大学</h3>
+            <h3 style="color: var(--xidian-red); margin-bottom: 10px;" class="en">Xidian University</h3>
+            <p style="color: var(--gray); margin-bottom: 20px;" class="zh">通信工程学院 · 电子信息工程专业 · 大二</p>
+            <p style="color: var(--gray); margin-bottom: 20px;" class="en">School of Telecommunications · Electronic Information Engineering · Year 2</p>
+            <div style="display: inline-flex; gap: 10px; flex-wrap: wrap; justify-content: center;">
+                <span style="background: rgba(46,125,50,0.1); color: var(--primary); padding: 5px 15px; border-radius: 20px; font-size: 0.85rem;"><i class="fas fa-microchip"></i> <span class="zh-inline">嵌入式系统</span><span class="en-inline">Embedded</span></span>
+                <span style="background: rgba(0,51,102,0.1); color: var(--xidian-blue); padding: 5px 15px; border-radius: 20px; font-size: 0.85rem;"><i class="fas fa-wifi"></i> <span class="zh-inline">物联网</span><span class="en-inline">IoT</span></span>
+                <span style="background: rgba(139,0,0,0.1); color: var(--xidian-red); padding: 5px 15px; border-radius: 20px; font-size: 0.85rem;"><i class="fas fa-robot"></i> <span class="zh-inline">智能硬件</span><span class="en-inline">Smart Hardware</span></span>
+            </div>
+        </div>
+
+        <div class="team-grid">
+            <div class="team-card fade-in">
+                <div class="team-avatar"><i class="fas fa-user"></i></div>
+                <h3 class="zh">Lee</h3>
+                <h3 class="en">Zhang Mingyuan</h3>
+                <div class="role" class="zh">项目负责人 / 硬件设计</div>
+                <div class="role" class="en">Project Lead / Hardware</div>
+                <p class="zh">负责整体项目规划、硬件电路设计与传感器选型，主导颜色识别算法的实现与优化。</p>
+                <p class="en">Responsible for project planning, hardware circuit design, sensor selection, and color recognition algorithm implementation.</p>
+            </div>
+            <div class="team-card fade-in">
+                <div class="team-avatar" style="background: linear-gradient(135deg, #4834d4, #686de0);"><i class="fas fa-user"></i></div>
+                <h3 class="zh">keria</h3>
+                <h3 class="en">Li Sihan</h3>
+                <div class="role" class="zh">软件开发 / 物联网</div>
+                <div class="role" class="en">Software / IoT</div>
+                <p class="zh">负责嵌入式软件开发、L610通信模块驱动编写，以及微信小程序端的远程监控界面开发。</p>
+                <p class="en">Responsible for embedded software development, L610 module driver, and WeChat mini-program remote monitoring interface.</p>
+            </div>
+            <div class="team-card fade-in">
+                <div class="team-avatar" style="background: linear-gradient(135deg, #00b894, #00cec9);"><i class="fas fa-user"></i></div>
+                <h3 class="zh">Sam</h3>
+                <h3 class="en">Wang Haoran</h3>
+                <div class="role" class="zh">结构设计 / 测试</div>
+                <div class="role" class="en">Structure / Testing</div>
+                <p class="zh">负责机械结构设计、3D建模与打印，以及系统整体测试与调试工作。</p>
+                <p class="en">Responsible for mechanical structure design, 3D modeling/printing, and overall system testing and debugging.</p>
+            </div>
+            <div class="team-card fade-in">
+                <div class="team-avatar" style="background: linear-gradient(135deg, #e17055, #fdcb6e);"><i class="fas fa-user"></i></div>
+                <h3 class="zh">李伟</h3>
+                <h3 class="en">Li Wei</h3>
+                <div class="role" class="zh">学号: 24019100025</div>
+                <div class="role" class="en">Student ID: 24019100025</div>
+                <p class="zh">参与项目的软件开发与系统测试工作，协助完成物联网通信模块的调试与优化。</p>
+                <p class="en">Participated in software development and system testing, assisted in debugging and optimization of IoT communication modules.</p>
+            </div>
+        </div>
+
+        <div style="max-width: 900px; margin: 60px auto 0; background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.08);" class="fade-in">
+            <h3 style="color: var(--xidian-red); margin-bottom: 20px; text-align: center;" class="zh"><i class="fas fa-award"></i> 项目荣誉</h3>
+            <h3 style="color: var(--xidian-red); margin-bottom: 20px; text-align: center;" class="en"><i class="fas fa-award"></i> Project Honors</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                <div style="text-align: center; padding: 20px;">
+                    <div style="font-size: 2.5rem; color: var(--xidian-gold); margin-bottom: 10px;"><i class="fas fa-trophy"></i></div>
+                    <h4 class="zh">xxx</h4>
+                    <h4 class="en">Excellent Course Design</h4>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-top: 5px;" class="zh">xxx</p>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-top: 5px;" class="en">Spring 2024</p>
+                </div>
+                <div style="text-align: center; padding: 20px;">
+                    <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 10px;"><i class="fas fa-lightbulb"></i></div>
+                    <h4 class="zh">xxx</h4>
+                    <h4 class="en">Innovation Project</h4>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-top: 5px;" class="zh">xxx</p>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-top: 5px;" class="en">Provincial Level</p>
+                </div>
+                <div style="text-align: center; padding: 20px;">
+                    <div style="font-size: 2.5rem; color: var(--xidian-blue); margin-bottom: 10px;"><i class="fas fa-certificate"></i></div>
+                    <h4 class="zh">xxx</h4>
+                    <h4 class="en">IoT Application Contest</h4>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-top: 5px;" class="zh">xxx</p>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-top: 5px;" class="en">Northwest Region 3rd Prize</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4 class="zh">关于项目</h4>
+                <h4 class="en">About Project</h4>
+                <p class="zh">本作品为西安电子科技大学通信工程学院大二学生课程设计项目。</p>
+                <p class="en">A course design project by sophomore students at Xidian University.</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="zh">联系方式</h4>
+                <h4 class="en">Contact</h4>
+                <p><i class="fas fa-envelope"></i> project@xidian.edu.cn</p>
+                <p><i class="fas fa-map-marker-alt"></i> <span class="zh-inline">西安市长安区西沣路266号</span><span class="en-inline">Xi'an, China</span></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 <span class="zh-inline">西安电子科技大学</span><span class="en-inline">Xidian University</span> | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

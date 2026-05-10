@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能分类垃圾桶 - 西安电子科技大学</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <div class="logo-icon"><i class="fas fa-recycle"></i></div>
+            <span class="zh">西电智能分类</span>
+            <span class="en">XDU Smart Bin</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active zh">首页</a><a href="index.html" class="active en">Home</a></li>
+            <li><a href="features.html" class="zh">功能介绍</a><a href="features.html" class="en">Features</a></li>
+            <li><a href="team.html" class="zh">团队信息</a><a href="team.html" class="en">Team</a></li>
+        </ul>
+        <button class="lang-switch" id="langSwitch">EN</button>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="xidian-tag">
+                    <i class="fas fa-university"></i>
+                    <span class="zh">西安电子科技大学 · 通信工程学院</span>
+                    <span class="en">Xidian University · School of Telecommunications</span>
+                </div>
+                <h1 class="zh">智能垃圾分类<br><span>存储机器人</span></h1>
+                <h1 class="en">Intelligent Waste<br><span>Sorting Robot</span></h1>
+                <p class="zh">基于物联网技术的智能垃圾分类存储系统，通过颜色识别与物理交互实现精准分类，支持远程监控与实时告警，为智慧校园建设贡献力量。</p>
+                <p class="en">An IoT-based intelligent waste sorting and storage system featuring color recognition and physical interaction for accurate classification, with remote monitoring and real-time alerts.</p>
+                <div class="hero-badges">
+                    <span class="badge"><i class="fas fa-wifi"></i> <span class="zh-inline">物联网</span><span class="en-inline">IoT</span></span>
+                    <span class="badge"><i class="fas fa-palette"></i> <span class="zh-inline">颜色识别</span><span class="en-inline">Color Recog</span></span>
+                    <span class="badge"><i class="fas fa-mobile-alt"></i> <span class="zh-inline">远程监控</span><span class="en-inline">Remote Monitor</span></span>
+                    <span class="badge"><i class="fas fa-robot"></i> <span class="zh-inline">智能交互</span><span class="en-inline">Smart Interaction</span></span>
+                </div>
+                <a href="features.html" class="cta-btn zh">了解详细功能 <i class="fas fa-arrow-right"></i></a>
+                <a href="features.html" class="cta-btn en">Explore Features <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="hero-image">
+                <img src="https://img.dfrobot.com.cn/makelog/none/4ca571414554ac884e2d74673e0a1a1c.png" alt="智能分类垃圾桶">
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="section-header fade-in">
+            <h2 class="zh">核心功能</h2>
+            <h2 class="en">Core Features</h2>
+            <p class="zh">四大创新技术，打造智慧垃圾分类新体验</p>
+            <p class="en">Four innovative technologies for a smarter waste sorting experience</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card fade-in">
+                <div class="feature-icon"><i class="fas fa-hand-pointer"></i></div>
+                <h3 class="zh">物理交互系统</h3>
+                <h3 class="en">Physical Interaction</h3>
+                <p class="zh">通过声音和LCD屏幕引导用户进行垃圾投放，实现人机物理交互，提升用户体验。</p>
+                <p class="en">Guides users through voice and LCD screen for waste disposal, enabling human-robot physical interaction.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon"><i class="fas fa-eye"></i></div>
+                <h3 class="zh">颜色识别分类</h3>
+                <h3 class="en">Color Recognition</h3>
+                <p class="zh">利用颜色传感器识别垃圾颜色，自动判断垃圾种类并执行相应分类存储动作。</p>
+                <p class="en">Uses color sensors to identify waste color, automatically determining type and executing sorting actions.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3 class="zh">安全距离检测</h3>
+                <h3 class="en">Safety Detection</h3>
+                <p class="zh">红外传感器确保用户在场且与机器保持至少10cm安全距离，保障使用安全。</p>
+                <p class="en">Infrared sensors ensure user presence and maintain at least 10cm safe distance for secure operation.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon"><i class="fas fa-cloud"></i></div>
+                <h3 class="zh">物联网通信</h3>
+                <h3 class="en">IoT Communication</h3>
+                <p class="zh">基于L610通信模块，支持手机端实时查看状态，存储不足时自动上报物业中心告警。</p>
+                <p class="en">L610 module enables real-time status viewing via mobile app and automatic alerts when storage is full.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="tech-section">
+        <div class="section-header fade-in">
+            <h2 class="zh">技术参数</h2>
+            <h2 class="en">Technical Specs</h2>
+            <p class="zh">精准数据，专业品质</p>
+            <p class="en">Precise data, professional quality</p>
+        </div>
+        <div class="tech-grid">
+            <div class="tech-item fade-in">
+                <div class="number">2</div>
+                <h4 class="zh">工作模式</h4>
+                <h4 class="en">Work Modes</h4>
+                <p class="zh">操作模式 / 维护模式</p>
+                <p class="en">Operation / Maintenance</p>
+            </div>
+            <div class="tech-item fade-in">
+                <div class="number">10cm</div>
+                <h4 class="zh">安全距离</h4>
+                <h4 class="en">Safe Distance</h4>
+                <p class="zh">红外检测最小距离</p>
+                <p class="en">Minimum IR detection range</p>
+            </div>
+            <div class="tech-item fade-in">
+                <div class="number">L610</div>
+                <h4 class="zh">通信模块</h4>
+                <h4 class="en">Comm Module</h4>
+                <p class="zh">4G物联网通信</p>
+                <p class="en">4G IoT Communication</p>
+            </div>
+            <div class="tech-item fade-in">
+                <div class="number">LCD</div>
+                <h4 class="zh">显示屏幕</h4>
+                <h4 class="en">Display</h4>
+                <p class="zh">交互式液晶显示</p>
+                <p class="en">Interactive LCD Display</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="section-header fade-in">
+            <h2 class="zh">实验展示</h2>
+            <h2 class="en">Project Gallery</h2>
+            <p class="zh">学生制作的实验智能垃圾桶实物照片</p>
+            <p class="en">Photos of the student-made experimental smart trash bin</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item fade-in">
+                <img src="https://img.dfrobot.com.cn/makelog/none/4ca571414554ac884e2d74673e0a1a1c.png" alt="智能垃圾桶正面">
+                <div class="gallery-overlay"><h4 class="zh">智能垃圾桶整体外观</h4><h4 class="en">Overall Appearance</h4></div>
+            </div>
+            <div class="gallery-item fade-in">
+                <img src="https://meizi-zjol-1577-pub.zjol.com.cn/jrsd/bwzg/202409/1830436664088326146_1280px.png" alt="垃圾分类机器人">
+                <div class="gallery-overlay"><h4 class="zh">分类识别系统</h4><h4 class="en">Sorting Recognition System</h4></div>
+            </div>
+            <div class="gallery-item fade-in">
+                <img src="https://img.36krcdn.com/20200410/v2_dccaaf3814c54e968ea54cf37f22ba4f_img_000?x-oss-process=image/format,jpg/interlace,1" alt="机器人工作">
+                <div class="gallery-overlay"><h4 class="zh">自动分类作业</h4><h4 class="en">Auto Sorting Operation</h4></div>
+            </div>
+            <div class="gallery-item fade-in">
+                <img src="https://pic4.zhimg.com/v2-ada67f6304bf58da256e3f9713a5395b_1440w.jpg" alt="西电校园">
+                <div class="gallery-overlay"><h4 class="zh">西安电子科技大学</h4><h4 class="en">Xidian University Campus</h4></div>
+            </div>
+            <div class="gallery-item fade-in">
+                <img src="https://www.iecube.com.cn/tmp/uploads/20221025/5421d592914104044066e96fc68fbe0e.png" alt="西电实验室">
+                <div class="gallery-overlay"><h4 class="zh">通信工程实验室</h4><h4 class="en">Telecommunications Lab</h4></div>
+            </div>
+            <div class="gallery-item fade-in">
+                <img src="https://img.redocn.com/sheying/20190215/jichangfenleilajixiang_10128973.jpg.400.jpg" alt="智能垃圾桶">
+                <div class="gallery-overlay"><h4 class="zh">物联网模块细节</h4><h4 class="en">IoT Module Details</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="video-section">
+        <h2 class="zh fade-in">项目演示视频</h2>
+        <h2 class="en fade-in">Project Demo Video</h2>
+        <p class="zh fade-in" style="color: rgba(255,255,255,0.7); margin-top: 10px;">观看智能分类垃圾桶的实际工作演示</p>
+        <p class="en fade-in" style="color: rgba(255,255,255,0.7); margin-top: 10px;">Watch the smart trash bin in action</p>
+        <div class="video-container fade-in">
+            <div class="video-wrapper">
+                <video controls poster="video-cover.jpg" style="max-width: 100%; border-radius: 10px;">
+                    <source src="robot-video.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4 class="zh">关于项目</h4>
+                <h4 class="en">About Project</h4>
+                <p class="zh">本作品为西安电子科技大学通信工程学院大二学生课程设计项目，旨在探索物联网技术在智慧环保领域的应用。</p>
+                <p class="en">A course design project by sophomore students at Xidian University School of Telecommunications, exploring IoT applications in smart environmental protection.</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="zh">联系方式</h4>
+                <h4 class="en">Contact</h4>
+                <p><i class="fas fa-envelope"></i> project@xidian.edu.cn</p>
+                <p><i class="fas fa-map-marker-alt"></i> <span class="zh-inline">陕西省西安市长安区西沣路兴隆段266号</span><span class="en-inline">266 Xifeng Rd, Chang'an, Xi'an, China</span></p>
+                <p><i class="fas fa-phone"></i> +86 29-8189XXXX</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="zh">相关链接</h4>
+                <h4 class="en">Links</h4>
+                <p><a href="https://www.xidian.edu.cn" target="_blank"><i class="fas fa-university"></i> <span class="zh-inline">西安电子科技大学官网</span><span class="en-inline">Xidian University</span></a></p>
+                <p><a href="https://ste.xidian.edu.cn" target="_blank"><i class="fas fa-graduation-cap"></i> <span class="zh-inline">通信工程学院</span><span class="en-inline">School of Telecommunications</span></a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 <span class="zh-inline">西安电子科技大学 · 智能分类垃圾桶项目组</span><span class="en-inline">Xidian University · Smart Sorting Bin Team</span> | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
